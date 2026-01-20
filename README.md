@@ -8,7 +8,7 @@
 
 ### A Full Stack Developer
 
-I'm a digital dreamer who turns ideas into reality with lines of code. Based in India, I specialize in technical education through hands-on learning and application development. [Find Me](https://sam-folio.vercel.app/)
+I'm a digital dreamer who turns ideas into reality with lines of code. Based in India, I specialize in technical education through hands-on learning and application development. [Find Me](https://sharmaaryan.me/)
 
 
 ### What I Do ?
@@ -37,7 +37,7 @@ I'm a digital dreamer who turns ideas into reality with lines of code. Based in 
 
 👨🏻‍💻 **Project 2:** "sam-folio"
 - React
-- Personal portfolio website with many functionalities, fully dynamic!
+- Old portfolio website with many functionalities, fully dynamic!
 > [Check it out](https://sam-folio.vercel.app/)
 
 <br/>
@@ -52,7 +52,7 @@ I'm a digital dreamer who turns ideas into reality with lines of code. Based in 
 
 #### For any inquiries or collaboration opportunities, feel free to reach out to me via the following channels:
 
-- 🏝️ [Website](https://sam-folio.vercel.app)
+- 🏝️ [Website](https://sharmaaryan.me/)
 
 - 📧 [Email](mailto:aryanmay0305@gmail.com)  
 
