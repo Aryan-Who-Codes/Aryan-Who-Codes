@@ -1,65 +1,32 @@
-[<img src="https://github.com/Aryan-Who-Codes/Aryan-Who-Codes/assets/115602437/3641812c-5b0f-465f-9ec8-5762dd6ad667" alt='Banner' style='width:100%'>](https://sam-folio.vercel.app)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.png">
+  <img src="./assets/header-light.png" alt="pixel to production: a design frame turning into React code and a passing build" width="100%">
+</picture>
 
----
+## hey, I'm Aryan
 
-<div align="center">
-  <h3>Hi 👋, I'm Aryan</h3>
-</div>
+I write full stack code for a living and break things for fun.
 
-### A Full Stack Developer
+```ts
+const aryan = {
+  based: "Ahmedabad, India",
+  daily: ["Next.js", "TypeScript", "NestJS", "PostgreSQL"],
+  alsoUse: ["React", "Tailwind", "TanStack Query", "Zustand", "Stripe", "Docker", "Electron"],
+  currently: "building a parking SaaS at DecodeUp (private repo, sorry)",
+  openTo: "remote roles and interesting side projects",
+};
+```
 
-I'm a digital dreamer who turns ideas into reality with lines of code. Based in India, I specialize in technical education through hands-on learning and application development. [Find Me](https://sharmaaryan.me/)
+### lately
 
+- took a mobile booking app from an empty folder to production in about a month
+- learned the hard way why payments and bookings need idempotency
+- rebuilt a tyre shop's web ERP as an Electron desktop app, because that's how the shop actually works
 
-### What I Do ?
+### things I poke at
 
-- 🌱 I’m currently learning Different JavaScript Frameworks.
-- 👯 I’m looking to collaborate on JavaScript and python projects.
-- 💬 Ask me about JS and Python Frameworks.
+AI coding agents, creative web stuff (WebGL, GSAP, motion) and dev tools. That's what all the forks are about.
 
-### Skills and Experience
+### say hi
 
-* ⚛️ React
-* 📱 React Native
-* 🐍 Python
-* 💻 HTML, CSS, JS
-  
-### Guided various projects to accomplishment throughout my journey. Curious about the impact?
-
-🦑 **Project 1:** "themellowcoder" (In-Development) 
-- MERN Stack
-- More than just a coding community platform!
-- Rich features such as OctoAI, Mellow Tunes, Discussion, Exploration, Plan A Code, Create stories, and more.
-- Created with MERN & love.
-> [Check it out](https://themellowcoder.vercel.app/)
-
-<br/>
-
-👨🏻‍💻 **Project 2:** "sam-folio"
-- React
-- Old portfolio website with many functionalities, fully dynamic!
-> [Check it out](https://sam-folio.vercel.app/)
-
-<br/>
-
-💻 **Project 3:** "COS"
-- Developing and maintaining web applications using Html, CSS and Javascript.
-- Collaborating with cross-functional teams including designers, devs and other developers to create high-quality projects.
-- Participating in code reviews and providing constructive feedback to other team members.
-> [Check it out](https://github.com/Aryan-Who-Codes/COS)
-
-### Let's Talk
-
-#### For any inquiries or collaboration opportunities, feel free to reach out to me via the following channels:
-
-- 🏝️ [Website](https://sharmaaryan.me/)
-
-- 📧 [Email](mailto:aryanmay0305@gmail.com)  
-
-- 💼 [LinkedIn](https://www.linkedin.com/in/aryan-who-codes/)  
-
----
-
-###### Don't forget to check out my repositories and projects. Your feedback, suggestions, and collaborations are always welcome!
-
-###### Thank you for visiting my GitHub profile. Let's create something amazing together! ✨
+[sharmaaryan.me](https://sharmaaryan.me) · [linkedin](https://www.linkedin.com/in/aryan-who-codes) · aryanmay0305@gmail.com
