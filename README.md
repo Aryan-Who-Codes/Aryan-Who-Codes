@@ -12,26 +12,26 @@
 
 ### hey, I'm Aryan
 
-Full stack developer in Ahmedabad. I like taking things apart to see how they work, then building them back simpler.
+Full stack developer in Ahmedabad. I like taking things apart to see how they work, then building them back simpler. Right now I'm shipping a parking SaaS at DecodeUp, where I learned the hard way why payments need idempotency.
 
-**Right now** I'm at DecodeUp, building a parking management SaaS for a US client. I built its customer mobile booking app from scratch and work across auth, payments, security and reporting. That code is private, so here's some of my own work:
-
-### selected work
+### recent work
 
 <p align="center">
-<a href="https://github.com/Aryan-Who-Codes/notewise"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/card-01-dark.svg">
-  <img src="./assets/card-01-light.svg" alt="notewise: AI tool that turns PDFs into interactive notes" width="32%">
-</picture></a>
-<a href="https://github.com/Aryan-Who-Codes/Sam_Imaginify"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/card-02-dark.svg">
-  <img src="./assets/card-02-light.svg" alt="Imaginify: AI image SaaS with payments and credits" width="32%">
-</picture></a>
-<a href="https://github.com/Aryan-Who-Codes/skill-up-academy"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/card-03-dark.svg">
-  <img src="./assets/card-03-light.svg" alt="SkillUp Academy: course platform" width="32%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/work-01-dark.svg">
+  <img src="./assets/work-01-light.svg" alt="Parking booking app: mobile-first booking app for a US parking SaaS, private client work" width="32%">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/work-02-dark.svg">
+  <img src="./assets/work-02-light.svg" alt="Tyre shop ERP: inventory, billing and customers, private freelance work" width="32%">
+</picture>
+<a href="https://sharmaaryan.me"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/work-03-dark.svg">
+  <img src="./assets/work-03-light.svg" alt="sharmaaryan.me: my portfolio built with Next.js and GSAP" width="32%">
 </picture></a>
 </p>
+
+<sub>Client work is private, so there's no code to link. Happy to walk you through it on a call.</sub>
 
 ### stack
 
@@ -40,10 +40,11 @@ Full stack developer in Ahmedabad. I like taking things apart to see how they wo
   <img src="./assets/stack-light.svg" alt="Stack: Next.js, React, TypeScript, Tailwind, TanStack Query, Zustand, NestJS, Node.js, Express, PostgreSQL, Stripe, Docker, Git, Electron, Vercel" width="100%">
 </picture>
 
-### lately
+### journey
 
-- took a mobile booking app from an empty folder to production in about a month
-- learned the hard way why payments and bookings need idempotency
-- rebuilt a tyre shop's web ERP as an Electron desktop app, because that's how the shop actually works
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/timeline-dark.svg">
+  <img src="./assets/timeline-light.svg" alt="Timeline: 2025 Outlier, AI response evaluation; 2025 to 2026 freelance tyre shop ERP; 2026 M.Sc. IT, First Class with Distinction; 2026 to now DecodeUp, parking SaaS customer app" width="100%">
+</picture>
 
 <sub>Off the clock I poke at AI coding agents, creative web (WebGL, GSAP, motion) and dev tools. That's what the forks are about.</sub>
