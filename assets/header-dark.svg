@@ -14,7 +14,8 @@
 <clipPath id="k6"><rect x="916" y="356" height="24" width="0"/></clipPath>
 </defs>
 <rect width="1280" height="400" fill="#0D1117"/><rect width="1280" height="400" fill="url(#d)"/>
-<text x="64" y="86" class="mono" font-size="17" fill="#8B7CFF">~/aryan-who-codes</text>
+<g transform="translate(62,58) scale(0.0625)"><rect width="512" height="512" rx="123" fill="#8B7CFF"/><text x="62" y="392" font-family="IS" font-style="italic" font-size="450" fill="#0D1117">a</text><text x="286" y="384" font-family="A9" font-size="340" fill="#FFB08A">/</text></g>
+<text x="104" y="86" class="mono" font-size="17" fill="#8B7CFF">~/aryan-who-codes</text>
 <text x="58" y="190" font-family="A9" font-size="92" letter-spacing="-4" fill="#F0F6FC">pixel<tspan fill="#8B7CFF" font-size="80"> →</tspan></text>
 <text x="58" y="285" font-family="IS" font-style="italic" font-size="100" letter-spacing="-1" fill="#8B7CFF">production.</text>
 <text x="64" y="344" class="mono" font-size="17" fill="#9198A1">full stack · Next.js · TypeScript · NestJS · PostgreSQL</text>
